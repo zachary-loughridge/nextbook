@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <!-- Sideways book with visible pages -->
+  <g transform="translate(2,3)">
+    <!-- Cover (left, spine) -->
+    <rect x="0" y="0" width="6" height="14" rx="1" fill="#1f2937" />
+
+    <!-- Pages stack (right side, slightly offset lines) -->
+    <g transform="translate(6,0)">
+      <rect x="0" y="0.6" width="10" height="12.8" rx="0.6" fill="#f8fafc" stroke="#e6e9ef" stroke-width="0.4" />
+      <path d="M1 3.2c2-1 6-1 8 0" fill="none" stroke="#e6e9ef" stroke-width="0.5" opacity="0.9" />
+      <path d="M1 6c2-1 6-1 8 0" fill="none" stroke="#e6e9ef" stroke-width="0.5" opacity="0.6" />
+      <path d="M1 9c2-1 6-1 8 0" fill="none" stroke="#e6e9ef" stroke-width="0.5" opacity="0.4" />
+    </g>
+
+    <!-- Slight page-edge shading -->
+    <path d="M6 1.4c3 0 8 0 10.5 2.6v8.4C14.5 14 9 14 6 14V1.4z" fill="#eef2f6" opacity="0.5" />
+  </g>
+</svg>
